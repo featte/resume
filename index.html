@@ -247,9 +247,9 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
 <a class="fab" id="fab" target="_blank" rel="noopener">💬 Let's talk</a>
 <div id="toast"></div>
 
-<!-- ============ YOUR RESUME DATA (edit here) ============ -->
+<!-- Backup copy of your data. The live site reads data.json (edited by the Telegram bot). -->
 <script>
-const DATA = {
+const FALLBACK = {
   name: "Dinesh Kanisen",
   roles: ["Application Support Engineer ⚙️", "Power Automate Builder 🤖", "Incident Firefighter 🚒", "Linux & Cloud Troubleshooter 🐧"],
   pdfTitle: "Application Support Engineer | Automation (Power Platform)",
@@ -341,13 +341,15 @@ const DATA = {
 const $ = s => document.querySelector(s);
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const D = DATA;
-const years = (() => { const [y, m] = D.careerStart.split("-").map(Number); const n = new Date(); return Math.floor(((n.getFullYear() - y) * 12 + n.getMonth() + 1 - m) / 12); })();
-
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),1800); }
 function burst(x, y, emojis){ for(let i=0;i<14;i++){ const b=el("span","burst",emojis[i%emojis.length]); b.style.left=x+"px"; b.style.top=y+"px";
   const a=Math.random()*Math.PI*2, r=60+Math.random()*90; b.style.setProperty("--x",Math.cos(a)*r+"px"); b.style.setProperty("--y",Math.sin(a)*r+"px");
   document.body.appendChild(b); setTimeout(()=>b.remove(),1000);} }
+
+let D;
+function render(data){
+D = data;
+const years = (() => { const [y, m] = D.careerStart.split("-").map(Number); const n = new Date(); return Math.floor(((n.getFullYear() - y) * 12 + n.getMonth() + 1 - m) / 12); })();
 
 // hero
 $("#name").textContent = D.name;
@@ -429,6 +431,8 @@ function setTheme(light){ document.body.classList.toggle("light",light); $("#the
 let saved=null; try{saved=localStorage.getItem("theme");}catch(e){}
 setTheme(saved==="light");
 $("#theme").onclick = () => setTheme(!document.body.classList.contains("light"));
+}
+fetch('data.json?t=' + Date.now()).then(r => { if (!r.ok) throw 0; return r.json(); }).catch(() => FALLBACK).then(render);
 </script>
 
 <!-- ============ PDF (real text PDF, recruiter / ATS friendly) ============ -->

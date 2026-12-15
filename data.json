@@ -1,0 +1,249 @@
+{
+  "name": "Dinesh Kanisen",
+  "roles": [
+    "Application Support Engineer ⚙️",
+    "Power Automate Builder 🤖",
+    "Incident Firefighter 🚒",
+    "Linux & Cloud Troubleshooter 🐧"
+  ],
+  "pdfTitle": "Application Support Engineer | Automation (Power Platform)",
+  "tagline": "I keep e-Commerce & mobile platforms running 24/7 — and automate the boring stuff so teams can focus on what matters.",
+  "email": "nesh11hsen@gmail.com",
+  "phone": "+60 12-976 3635",
+  "whatsapp": "60129763635",
+  "location": "Kuala Lumpur, Malaysia",
+  "careerStart": "2017-02",
+  "pills": [
+    "🟢 Open to opportunities",
+    "📍 Kuala Lumpur",
+    "🌐 Remote-friendly",
+    "🏆 Innovation Award 2024"
+  ],
+  "summary": "Experienced IT professional with a strong background in Network Operations and Application Support, specializing in e-Commerce and secure mobile server platforms. Proven expertise in designing and implementing automation solutions using Microsoft Power Platform, including Power Automate workflows and Canvas Power Apps, to streamline business processes and improve operational efficiency. Skilled in integrating systems using REST APIs, connectors and JSON, enabling seamless data flow across Microsoft 365, cloud services and internal applications. Proficient in troubleshooting across servers, containers (Podman), databases (PostgreSQL) and AWS cloud environments, with hands-on experience in monitoring tools such as Nagios, Grafana and ELK. Adept at managing incidents via Jira, supporting deployments and ensuring high availability across production, UAT and DR environments.",
+  "skills": {
+    "🤖 Automation": [
+      "Power Automate (RPA & Logic)",
+      "Power Apps (Canvas)",
+      "Power Fx",
+      "Excel Script (TypeScript)",
+      "Google Apps Script",
+      "Bash",
+      "PowerShell",
+      "Batch Script",
+      "Python",
+      "HTML + CSS"
+    ],
+    "📡 Monitoring": [
+      "Nagios XI",
+      "Grafana",
+      "OpenSearch",
+      "ELK Stack / Filebeat"
+    ],
+    "☁️ Cloud & DevOps": [
+      "AWS EC2 / S3 / CloudWatch",
+      "Ansible",
+      "Podman",
+      "Git"
+    ],
+    "🖥️ Servers & OS": [
+      "Linux (RHEL)",
+      "Windows Server",
+      "Apache Tomcat",
+      "Nginx",
+      "PostgreSQL",
+      "Firewalls & VPN"
+    ],
+    "💼 Microsoft 365": [
+      "Excel (Advanced & Macros)",
+      "Power BI",
+      "SharePoint",
+      "Teams workflows"
+    ],
+    "🤝 Collaboration": [
+      "Jira",
+      "Confluence",
+      "Microsoft Teams"
+    ]
+  },
+  "ratings": [
+    [
+      "🤖 Automation Development",
+      95
+    ],
+    [
+      "🔍 Troubleshooting",
+      85
+    ],
+    [
+      "🗣️ Stakeholder Communication",
+      90
+    ],
+    [
+      "☁️ Cloud & Containers",
+      70
+    ]
+  ],
+  "jobs": [
+    {
+      "em": "⚙️",
+      "title": "Application Support Engineer (IMS)",
+      "company": "Infinitium Technology Services, Malaysia",
+      "when": "Dec 2024 – Present",
+      "bullets": [
+        "Provide 1st and 2nd level technical support for e-Commerce and mobile server applications across development, staging, UAT, DR and production environments.",
+        "Diagnose and troubleshoot issues across multiple layers: web/app servers (Apache Tomcat, Nginx), containers (Podman), OS (RHEL, Windows Server), databases (PostgreSQL), network & security (firewalls, VPNs), cloud (AWS EC2, S3, CloudWatch) and automation (Ansible).",
+        "Monitor system health, performance and availability using Nagios, Grafana and Filebeat/ELK.",
+        "Design and maintain Power Automate workflows to streamline operations, reduce manual work and improve system reliability.",
+        "Support and enhance Power Platform integrations with internal systems and external services via APIs and connectors.",
+        "Resolve incident and service request tickets in Jira, following SLA timelines and escalation procedures.",
+        "Take part in deployments, rollbacks, certificate renewals and patching/hotfix activities with minimal downtime.",
+        "Assist customers and internal users during UAT and post-deployment validation; collaborate with Project Managers, QA and developers.",
+        "Maintain application-level monitoring to ensure data integrity and operational continuity."
+      ]
+    },
+    {
+      "em": "📡",
+      "title": "Network Operations Center (NOC) Engineer",
+      "company": "Infinitium Technology Services, Malaysia",
+      "when": "Feb 2022 – Nov 2024",
+      "bullets": [
+        "Monitored network, infrastructure, database and application performance to ensure high availability.",
+        "Performed 1st level troubleshooting to mitigate issues; administered Nagios XI (add/remove/configure alerts).",
+        "Developed and managed Power Automate flows (cloud & desktop) to automate repetitive operational tasks and incident handling.",
+        "Built integrations between Microsoft 365 (Excel, SharePoint, Teams) and internal systems to improve workflow efficiency.",
+        "Designed automated notification systems and reporting tools using Power Platform and scripting; extended automation with JSON, APIs and connectors.",
+        "Reduced manual workload with RPA and workflow automation, improving SLA response times.",
+        "Resolved incident and service request tickets in Jira following SLA timelines and escalation procedures.",
+        "Worked closely with the Integrated Mobile Secure team to develop PowerShell/Bash scripts."
+      ]
+    },
+    {
+      "em": "🛰️",
+      "title": "Telecommunication Site Engineer",
+      "company": "Bestium Technologies Sdn Bhd, Malaysia",
+      "when": "Jan 2018 – Jan 2022",
+      "bullets": [
+        "Site technician for Google servers and network equipment (switches, routers).",
+        "Ticket-based on-call support with 24/7 standby maintenance, including outstation support when needed."
+      ]
+    },
+    {
+      "em": "🔧",
+      "title": "Field Engineer",
+      "company": "E-com Solution Sdn Bhd, Malaysia",
+      "when": "Feb 2017 – Dec 2017",
+      "bullets": [
+        "Troubleshot equipment faults escalated by Ericsson Malaysia Sdn Bhd.",
+        "Prepared quarterly preventive maintenance reports; 24/7 on-call and outstation standby support."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "em": "🏆",
+      "award": true,
+      "title": "Innovation Award 2024",
+      "short": "Recognised by Infinitium for delivering impactful automation solutions.",
+      "tags": [
+        "Award"
+      ],
+      "bullets": []
+    },
+    {
+      "em": "🔁",
+      "title": "SFTP Migration: Windows → Linux",
+      "role": "IMS2 Application Support",
+      "short": "Led the Q1 migration of SFTP operations to Linux-based environments.",
+      "tags": [
+        "Linux",
+        "Bash",
+        "PowerShell",
+        "Nagios"
+      ],
+      "bullets": [
+        "Successfully completed the IMS2 project to migrate SFTP operations to Linux.",
+        "Automated daily enrolment file processing with Bash and PowerShell for better reliability.",
+        "Added Nagios alerts to detect file presence, backups and error logs."
+      ]
+    },
+    {
+      "em": "🤖",
+      "title": "Teams Bot for Standby PIC Tracking",
+      "role": "NOC",
+      "short": "Real-time tracking of standby personnel across departments.",
+      "tags": [
+        "Power Automate",
+        "Excel Script",
+        "Teams"
+      ],
+      "bullets": [
+        "Built with Power Automate + Excel Script + Teams integration.",
+        "Automated real-time tracking of standby personnel across departments.",
+        "Improved visibility and response time with automated notifications."
+      ]
+    },
+    {
+      "em": "📧",
+      "title": "Automated Incident Email Notification",
+      "role": "NOC",
+      "short": "Consistent, timely incident updates to clients — no manual emails.",
+      "tags": [
+        "Power Automate",
+        "Excel"
+      ],
+      "bullets": [
+        "Designed a Power Automate-based communication workflow.",
+        "Integrated Excel templates and mailing logic for automated client updates.",
+        "Reduced manual effort and ensured consistent, timely incident communication."
+      ]
+    },
+    {
+      "em": "📱",
+      "title": "Power Apps Flow Monitoring App",
+      "role": "NOC",
+      "short": "Mobile app to watch automation flows, logs and metrics on the go.",
+      "tags": [
+        "Power Apps",
+        "SharePoint",
+        "Excel"
+      ],
+      "bullets": [
+        "Designed a Canvas Power App to monitor automation workflows and track output in real time.",
+        "Mobile-friendly access for ops teams to view flow statuses, logs and key metrics.",
+        "Integrated with Power Automate and Excel/SharePoint for live updates and faster incident response."
+      ]
+    },
+    {
+      "em": "📊",
+      "title": "Automated Shift Handover Reporting",
+      "role": "NOC",
+      "short": "One data source → HTML/JSON emails, PDFs and Teams posts, triggered by keywords.",
+      "tags": [
+        "Excel Web",
+        "Power Automate",
+        "Teams",
+        "OneDrive"
+      ],
+      "bullets": [
+        "Revamped daily shift handover using Excel for Web (real-time collaboration) + Power Automate.",
+        "Auto-generated HTML/JSON email reports, PDF reports in OneDrive and Microsoft Teams posts.",
+        "Keyword-triggered automation in Teams to start report generation and distribution."
+      ]
+    }
+  ],
+  "certs": [
+    "🎖️ CCNA Exploration: Network Fundamentals",
+    "🥇 Certified Network Engineer for IPv6 (Gold)",
+    "💻 Udemy: JavaScript Fundamentals",
+    "⚡ Udemy: Build Solutions with Power Apps, Power Automate & SharePoint"
+  ],
+  "education": [
+    [
+      "🎓",
+      "Bachelor of Data Communication and Networking",
+      "Multimedia University (MMU Melaka) · Jun 2012 – Oct 2016"
+    ]
+  ],
+  "availability": "Open to roles in Kuala Lumpur and remote opportunities. Comfortable with cross-timezone collaboration and occasional travel.",
+  "quote": "“Keeps systems running, prevents outages, and automates the repetitive stuff.” ⚡"
+}
