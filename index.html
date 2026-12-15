@@ -1,396 +1,530 @@
 <!doctype html>
-
 <html lang="en">
 <head>
-  <link rel="icon" href="resume.png" type="image/png">
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Work_Profile — Dinesh Kanisen</title>
-  <style>
-    :root {
-  --bg: #f4f7fa;
-  --card: #ffffff;
-  --accent: #ff7a18; /* Vivid orange for contrast */
-  --muted: #4a4a4a;  /* Darker muted text for readability */
-  --white: #1f1f1f;
-  --glass: rgba(255, 255, 255, 0.75); /* lighter glass */
-  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Dinesh Kanisen — Application Support & Automation Engineer</title>
+<meta name="description" content="Dinesh Kanisen — Application Support Engineer in Kuala Lumpur. Power Automate, Power Apps, Linux, AWS, monitoring and incident management." />
+<link rel="icon" href="resume.png" type="image/png">
+<style>
+:root{
+  --bg1:#0f0c29; --bg2:#24243e; --bg3:#302b63;
+  --card:rgba(255,255,255,.07); --card-b:rgba(255,255,255,.14);
+  --text:#f5f5ff; --muted:#b9b8d6;
+  --orange:#ff7a18; --pink:#ff3d7f; --cyan:#22d3ee; --lime:#a3e635; --violet:#a78bfa;
+  --grad:linear-gradient(90deg,var(--orange),var(--pink),var(--violet));
+  --shadow:0 10px 30px rgba(0,0,0,.35);
 }
+body.light{
+  --bg1:#fff7ef; --bg2:#fdf2f8; --bg3:#eef6ff;
+  --card:rgba(255,255,255,.85); --card-b:rgba(20,20,60,.10);
+  --text:#1b1b33; --muted:#55557a;
+  --shadow:0 10px 30px rgba(60,40,120,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;color:var(--text);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  background:var(--bg1);min-height:100vh;line-height:1.55;
+  transition:background .4s,color .4s;
+}
+a{color:inherit}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(135deg,var(--bg1),var(--bg3),var(--bg2));transition:background .4s}
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--grad);z-index:50}
+.blob{position:fixed;border-radius:50%;filter:blur(70px);opacity:.35;z-index:-1;animation:float 14s ease-in-out infinite}
+.b1{width:320px;height:320px;background:var(--pink);top:-80px;left:-80px}
+.b2{width:280px;height:280px;background:var(--cyan);bottom:-60px;right:-60px;animation-delay:-5s}
+.b3{width:220px;height:220px;background:var(--orange);top:40%;left:60%;animation-delay:-9s}
+@keyframes float{50%{transform:translate(40px,30px) scale(1.1)}}
 
-* {
-  box-sizing: border-box;
-}
+nav{position:sticky;top:0;z-index:40;display:flex;gap:6px;align-items:center;justify-content:space-between;
+  padding:10px 16px;backdrop-filter:blur(12px);background:rgba(15,12,41,.35);border-bottom:1px solid var(--card-b)}
+body.light nav{background:rgba(255,255,255,.6)}
+nav .logo{font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav .links a{text-decoration:none;font-size:13px;padding:6px 10px;border-radius:99px;white-space:nowrap;color:var(--muted)}
+nav .links a:hover{background:var(--card);color:var(--text)}
+.iconbtn{border:1px solid var(--card-b);background:var(--card);color:var(--text);border-radius:99px;
+  width:36px;height:36px;cursor:pointer;font-size:16px;flex:none}
 
-body {
-  margin: 0;
-  background: linear-gradient(180deg, #e8ecf3 0%, #f9fbfe 100%);
-  color: var(--white);
-  -webkit-font-smoothing: antialiased;
-}
+.wrap{max-width:1040px;margin:0 auto;padding:20px 16px 90px}
+section{margin-top:44px}
+h2{font-size:24px;margin:0 0 16px;display:flex;gap:10px;align-items:center}
+h2 .em{font-size:26px}
+.card{background:var(--card);border:1px solid var(--card-b);border-radius:18px;padding:18px;box-shadow:var(--shadow);backdrop-filter:blur(10px)}
 
-.wrap {
-  max-width: 1000px;
-  margin: 28px auto;
-  padding: 28px;
-}
+/* hero */
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:center;margin-top:24px}
+.hello{font-size:15px;color:var(--muted)}
+.wave{display:inline-block;animation:wave 2s infinite;transform-origin:70% 70%}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(14deg)}20%{transform:rotate(-8deg)}}
+.name{font-size:clamp(34px,7vw,56px);font-weight:900;line-height:1.05;margin:6px 0;
+  background:var(--grad);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.role{font-size:clamp(17px,3.5vw,22px);font-weight:700;min-height:1.6em}
+.role .cursor{display:inline-block;width:2px;background:var(--orange);margin-left:2px;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.tagline{color:var(--muted);margin:10px 0 16px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pill{font-size:13px;padding:6px 12px;border-radius:99px;background:var(--card);border:1px solid var(--card-b)}
+.pill.open{border-color:rgba(163,230,53,.6)}
+.pill.open::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lime);margin-right:6px;box-shadow:0 0 0 0 var(--lime);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(163,230,53,0)}100%{box-shadow:0 0 0 0 rgba(163,230,53,0)}}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:12px;font-weight:700;font-size:14px;
+  border:0;cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--grad);color:#fff;box-shadow:0 8px 20px rgba(255,61,127,.35)}
+.btn.ghost{background:var(--card);color:var(--text);border:1px solid var(--card-b)}
+.contact-card .row{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;cursor:pointer;transition:background .2s}
+.contact-card .row:hover{background:var(--card)}
+.contact-card .ico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-size:18px;background:linear-gradient(135deg,rgba(255,122,24,.25),rgba(167,139,250,.25))}
+.contact-card small{color:var(--muted);display:block;font-size:12px}
 
-.download-btn {
-  background: var(--accent);
-  color: white;
-  padding: 8px 14px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  margin-bottom: 14px;
-  font-size: 14px;
-}
-.download-btn:hover {
-  opacity: 0.9;
-}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{text-align:center;padding:16px 8px}
+.stat .em{font-size:26px}
+.stat .num{font-size:30px;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .lbl{font-size:13px;color:var(--muted)}
 
-.card {
-  background: var(--card);
-  border-radius: 14px;
-  padding: 22px;
-  display: grid;
-  grid-template-columns: 320px 1fr;
-  gap: 22px;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-}
+/* skills */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{border:1px solid var(--card-b);background:var(--card);color:var(--text);padding:8px 14px;border-radius:99px;font-size:13px;font-weight:600;cursor:pointer;transition:.2s}
+.chip.active{background:var(--grad);color:#fff;border-color:transparent}
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.skill{padding:12px;border-radius:14px;background:var(--card);border:1px solid var(--card-b);font-size:14px;font-weight:600;
+  transition:transform .25s,opacity .25s;cursor:default}
+.skill:hover{transform:translateY(-3px) rotate(-1deg)}
+.skill .cat{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-top:2px}
+.skill.hide{display:none}
+.bars{display:grid;gap:12px;margin-top:18px}
+.bar .top{display:flex;justify-content:space-between;font-size:14px;font-weight:600;margin-bottom:5px}
+.track{height:10px;border-radius:99px;background:rgba(127,127,160,.25);overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--grad);border-radius:99px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
 
-.left {
-  padding: 14px;
-  background: var(--glass);
-  border-radius: 10px;
-}
+/* timeline */
+.timeline{position:relative;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:3px;border-radius:3px;background:var(--grad)}
+.job{position:relative;margin-bottom:14px}
+.job::before{content:attr(data-em);position:absolute;left:-32px;top:14px;width:28px;height:28px;border-radius:50%;
+  display:grid;place-items:center;background:var(--bg3);border:2px solid var(--pink);font-size:13px}
+body.light .job::before{background:#fff}
+.job .head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;cursor:pointer}
+.job h3{margin:0;font-size:17px}
+.job .co{color:var(--muted);font-size:14px}
+.job .when{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:rgba(34,211,238,.15);color:var(--cyan);white-space:nowrap}
+body.light .job .when{color:#0e7490}
+.job .toggle{font-size:13px;color:var(--orange);font-weight:700;margin-top:8px}
+.job ul{margin:10px 0 0;padding-left:18px;color:var(--muted);display:none}
+.job.open ul{display:block;animation:fade .35s}
+.job li{margin:4px 0}
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}}
 
-.name {
-  font-size: 22px;
-  font-weight: 700;
-  color: var(--white);
-  margin-bottom: 6px;
-}
+/* projects */
+.projgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.proj{cursor:pointer;transition:transform .2s,border-color .2s;position:relative;overflow:hidden}
+.proj:hover{transform:translateY(-4px);border-color:var(--pink)}
+.proj .em{font-size:30px}
+.proj h3{margin:6px 0 4px;font-size:16px}
+.proj p{margin:0;color:var(--muted);font-size:14px}
+.proj .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.proj .tags span{font-size:11px;padding:3px 8px;border-radius:99px;background:rgba(255,122,24,.15);color:var(--orange);font-weight:700}
+.proj ul{display:none;margin:10px 0 0;padding-left:18px;font-size:13px;color:var(--muted)}
+.proj.open ul{display:block;animation:fade .35s}
+.proj .more{font-size:12px;font-weight:700;color:var(--cyan);margin-top:8px}
+.proj.award{background:linear-gradient(135deg,rgba(255,122,24,.25),rgba(255,61,127,.2))}
 
-.title {
-  color: var(--accent);
-  font-weight: 600;
-  margin-bottom: 12px;
-}
+/* misc */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed var(--card-b)}
+.list li:last-child{border:0}
+.cta{text-align:center;padding:30px 18px;background:linear-gradient(135deg,rgba(255,122,24,.25),rgba(167,139,250,.25))}
+.cta h2{justify-content:center}
+.quote{font-style:italic;color:var(--muted);text-align:center;margin-top:24px}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:45;background:#25d366;color:#fff;text-decoration:none;font-weight:800;
+  padding:12px 16px;border-radius:99px;box-shadow:0 10px 24px rgba(0,0,0,.3);display:flex;gap:8px;align-items:center;font-size:14px}
+#toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%) translateY(20px);opacity:0;background:#111;color:#fff;
+  padding:10px 16px;border-radius:12px;font-size:14px;transition:.3s;z-index:60;pointer-events:none}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+.burst{position:fixed;pointer-events:none;font-size:22px;z-index:70;animation:burst 1s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) scale(.6);opacity:0}}
 
-.contact {
-  font-size: 13px;
-  color: var(--muted);
-  line-height: 1.7;
+@media (max-width:760px){
+  .hero,.two{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  nav .links{display:none}
 }
-
-.section {
-  margin-top: 14px;
-}
-
-.label {
-  font-size: 12px;
-  color: var(--muted);
-  letter-spacing: 0.6px;
-  margin-bottom: 8px;
-}
-
-.skills {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
-}
-
-.skill {
-  background: rgba(0, 0, 0, 0.05);
-  padding: 8px;
-  border-radius: 8px;
-  font-size: 13px;
-  color: var(--white);
-}
-
-.badge {
-  display: inline-block;
-  padding: 6px 10px;
-  border-radius: 999px;
-  background: #eceff4;
-  font-size: 12px;
-  color: var(--muted);
-  margin: 6px 6px 0 0;
-}
-
-.right {
-  padding: 14px;
-}
-
-h2 {
-  margin: 4px 0 10px;
-  font-size: 16px;
-  color: var(--accent);
-}
-
-p.lead {
-  color: var(--white);
-  margin: 0 0 12px;
-  line-height: 1.45;
-}
-
-.grid2 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-
-.box {
-  background: rgba(0, 0, 0, 0.03);
-  padding: 12px;
-  border-radius: 10px;
-}
-
-ul {
-  margin: 0;
-  padding-left: 18px;
-  color: var(--muted);
-}
-
-.bars {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.bar {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.bar .labelb {
-  width: 160px;
-  font-size: 13px;
-  color: var(--muted);
-}
-
-.progress {
-  flex: 1;
-  height: 10px;
-  background: #e3e6ec;
-  border-radius: 99px;
-  overflow: hidden;
-}
-
-.progress > i {
-  display: block;
-  height: 100%;
-  background: linear-gradient(90deg, #ff7a18, #ffb347); /* vivid orange to light gold */
-}
-
-.ach {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.ach .item {
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
-}
-
-.icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
-  background: #f3f4f6;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  color: var(--accent);
-}
-
-.quote {
-  margin-top: 12px;
-  padding: 12px;
-  background: linear-gradient(90deg, rgba(255,122,24,0.1), rgba(255, 179, 71, 0.08));
-  border-radius: 8px;
-  color: var(--white);
-  font-style: italic;
-}
-
-footer {
-  margin-top: 18px;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-@media (max-width: 880px) {
-  .card {
-    grid-template-columns: 1fr;
-  }
-  .left {
-    order: 2;
-  }
-  .right {
-    order: 1;
-  }
-  .wrap {
-    padding: 16px;
-  }
-}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <button id="downloadPDF" class="download-btn">📥 Download as PDF</button>
-    <div class="card" role="region" aria-label="Professional Profile Card for Dinesh Kanisen">
-      <aside class="left">
-        <div class="name">Dinesh Kanisen</div>
-        <div class="title">Application Support Engineer</div>
-        <div class="contact">
-          nesh11hsen@gmail.com<br>
-          +60 12-976 3635<br>
-          Kuala Lumpur, Malaysia
-        </div><div class="section">
-      <div class="label">Core Skills</div>
-      <div class="skills">
-        <div class="skill"><strong>Servers &amp; Infra</strong><br>Tomcat · Nginx · Podman · AWS</div>
-        <div class="skill"><strong>Monitoring</strong><br>Nagios · ELK / Opensearch</div>
-        <div class="skill"><strong>Automation</strong><br>Power_Automate ·  Power_Apps ·  Excel_Script · Bash · PowerShell · Bat · </div>
-        <div class="skill"><strong>Collaboration</strong><br>Jira · Confluence · MS Teams</div>
-      </div>
-    </div>
+<div id="progress"></div>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
 
-    <div class="section">
-      <div class="label">Tools &amp; Technologies</div>
-      <div>
-        <span class="badge">PowerPlatform</span>
-        <span class="badge">Ansible</span>
-        <span class="badge">Git</span>
-        <span class="badge">Podman</span>
-        <span class="badge">Excel (TypeScript)</span>
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="label">Availability</div>
-      <div class="contact">Open to roles in Kuala Lumpur and remote opportunities. Comfortable with cross-timezone collaboration and occasional travel.</div>
-    </div>
-
-  </aside>
-
-  <main class="right">
-    <h2>At a glance</h2>
-    <p class="lead">IT professional with 6+ years of experience ensuring system availability, delivering automation solutions, and managing incidents across global teams. Verse at tracing issues across application, container, OS, network and cloud layers.</p>
-
-    <div class="grid2">
-      <div class="box">
-        <h3 style="color:var(--white);margin:0 0 8px">Problem-Solving Style</h3>
-        <ul>
-          <li>Streamlining repetitive tasks through automation to boost efficiency, accuracy, and speed in daily operations</li>
-          <li>Multi-layer troubleshooting: appserver → webserver  → network → cloud</li>
-          <li>Incident management with SLA adherence and escalation</li>
-          <li>Deployment support, certificate renewals, patch upgrades and post-deploy validation</li>
-          <li>Proficient in the Microsoft 365 ecosystem, with deep expertise in Power Automate and Power Apps</li>
-        </ul>
-      </div>
-
-<div class="box">
-  <h3 style="color:var(--white);margin:0 0 8px">Key Achievements</h3>
-  <div class="ach">
-
-    <div class="item">
-      <div class="icon">🏆</div>
-      <div>
-        <strong>2024 Innovation Award</strong>
-        <div style="color:var(--muted)">
-          Recognised by Infinitium for delivering impactful automation solutions
-        </div>
-      </div>
-    </div>
-
-    <div class="item">
-      <div class="icon">🔁</div>
-      <div>
-        <strong>SFTP Migration</strong>
-        <div style="color:var(--muted)">
-          Led Windows → Linux SFTP migration with automation, monitoring, and improved reliability across client integrations
-        </div>
-      </div>
-    </div>
-
-    <div class="item">
-      <div class="icon">🤖</div>
-      <div>
-        <strong>Teams Bot for Standby PIC Tracking</strong>
-        <div style="color:var(--muted)">
-          Built using Power Automate + Excel Script + Teams integration to enable real-time tracking and improve response time
-        </div>
-      </div>
-    </div>
-
-    <div class="item">
-      <div class="icon">📧</div>
-      <div>
-        <strong>Automated Incident Notification System</strong>
-        <div style="color:var(--muted)">
-          Designed Power Automate workflows with Excel templates for automated client updates, improving consistency and reducing manual effort
-        </div>
-      </div>
-    </div>
-
-    <div class="item">
-      <div class="icon">📱</div>
-      <div>
-        <strong>Power Apps Flow Monitoring App</strong>
-        <div style="color:var(--muted)">
-          Developed a Canvas Power App for real-time monitoring of workflows, logs, and outputs with mobile accessibility
-        </div>
-      </div>
-    </div>
-
-    <div class="item">
-      <div class="icon">📊</div>
-      <div>
-        <strong>Automated Shift Handover Reporting</strong>
-        <div style="color:var(--muted)">
-          Built Power Automate solution with Excel Web to generate HTML/JSON emails, PDFs in OneDrive, and Teams posts via keyword triggers
-        </div>
-      </div>
-    </div>
-
+<nav>
+  <span class="logo">⚡ Dinesh.K</span>
+  <div class="links">
+    <a href="#skills">🧰 Skills</a><a href="#experience">💼 Experience</a><a href="#projects">🚀 Projects</a><a href="#more">🎓 Certs</a><a href="#contact">📬 Contact</a>
   </div>
-</div>
+  <button class="iconbtn" id="theme" title="Light / dark mode" aria-label="Switch light or dark mode">🌙</button>
+</nav>
 
-    <div style="margin-top:12px" class="box">
-      <h3 style="color:var(--white);margin:0 0 8px">Skills Rating</h3>
-      <div class="bars">
-        <div class="bar"><div class="labelb">Automation Development</div><div class="progress" aria-hidden="true"><i style="width:95%"></i></div></div>
-        <div class="bar"><div class="labelb">Troubleshooting</div><div class="progress" aria-hidden="true"><i style="width:85%"></i></div></div>
-        <div class="bar"><div class="labelb">Stakeholder Communication</div><div class="progress" aria-hidden="true"><i style="width:90%"></i></div></div>
-        <div class="bar"><div class="labelb">Cloud &amp; Containers</div><div class="progress" aria-hidden="true"><i style="width:70%"></i></div></div>
+<div class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div>
+      <div class="hello">Hi there <span class="wave">👋</span> I'm</div>
+      <h1 class="name" id="name"></h1>
+      <div class="role"><span id="typed"></span><span class="cursor">&nbsp;</span></div>
+      <p class="tagline" id="tagline"></p>
+      <div class="pills" id="pills"></div>
+      <div class="btns">
+        <button class="btn primary" id="pdfBtn">📥 Download Resume (PDF)</button>
+        <a class="btn ghost" id="mailBtn">✉️ Email me</a>
       </div>
     </div>
+    <div class="card contact-card" id="contactCard"></div>
+  </header>
 
-    <div class="quote">“Keeps systems running, prevents outages, and automate repetitive tasks.”</div>
+  <!-- STATS -->
+  <section class="stats reveal" id="stats"></section>
 
-    <footer>My profile based on resume — Application Support • Network Operations • Automation</footer>
+  <!-- ABOUT -->
+  <section class="reveal">
+    <h2><span class="em">🙋‍♂️</span>About me</h2>
+    <div class="card" id="about"></div>
+  </section>
 
-  </main>
+  <!-- SKILLS -->
+  <section id="skills" class="reveal">
+    <h2><span class="em">🧰</span>Skills <small style="font-size:13px;color:var(--muted);font-weight:500">— tap a category</small></h2>
+    <div class="card">
+      <div class="chips" id="chips"></div>
+      <div class="skillgrid" id="skillgrid"></div>
+      <div class="bars" id="bars"></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="reveal">
+    <h2><span class="em">💼</span>Experience <small style="font-size:13px;color:var(--muted);font-weight:500">— tap to expand</small></h2>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="reveal">
+    <h2><span class="em">🚀</span>Projects &amp; Wins</h2>
+    <div class="projgrid" id="projgrid"></div>
+  </section>
+
+  <!-- CERTS / EDU -->
+  <section id="more" class="two reveal">
+    <div class="card"><h2><span class="em">📜</span>Certifications</h2><ul class="list" id="certs"></ul></div>
+    <div class="card"><h2><span class="em">🎓</span>Education</h2><ul class="list" id="edu"></ul>
+      <h2 style="margin-top:18px"><span class="em">🌏</span>Availability</h2><p style="margin:0;color:var(--muted)" id="avail"></p></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="reveal">
+    <div class="card cta">
+      <h2><span class="em">🤝</span>Let's work together</h2>
+      <p style="color:var(--muted);margin:0 0 16px">Hiring for application support, automation or NOC roles? I'd love to chat.</p>
+      <div class="btns" style="justify-content:center" id="ctaBtns"></div>
+    </div>
+    <p class="quote" id="quote"></p>
+  </section>
+
+  <footer>Made with ☕ &amp; ⚡ by Dinesh Kanisen · Hosted on GitHub Pages</footer>
 </div>
 
-  </div>  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>  <script>
-    document.getElementById("downloadPDF").addEventListener("click", function () {
-      const { jsPDF } = window.jspdf;
-      const doc = new jsPDF("p", "pt", "a4");
-      const element = document.querySelector(".card");
-      html2canvas(element, { scale: 2 }).then(canvas => {
-          const imgData = canvas.toDataURL("image/png");
-          const pageWidth = doc.internal.pageSize.getWidth();
-          const imgWidth = pageWidth - 40;
-          const imgHeight = canvas.height * imgWidth / canvas.width;
-          doc.addImage(imgData, "PNG", 20, 20, imgWidth, imgHeight);
-          doc.save("DineshKanisen_Profile.pdf");
-      });
-    });
-  </script></body>
+<a class="fab" id="fab" target="_blank" rel="noopener">💬 Let's talk</a>
+<div id="toast"></div>
+
+<!-- ============ YOUR RESUME DATA (edit here) ============ -->
+<script>
+const DATA = {
+  name: "Dinesh Kanisen",
+  roles: ["Application Support Engineer ⚙️", "Power Automate Builder 🤖", "Incident Firefighter 🚒", "Linux & Cloud Troubleshooter 🐧"],
+  pdfTitle: "Application Support Engineer | Automation (Power Platform)",
+  tagline: "I keep e-Commerce & mobile platforms running 24/7 — and automate the boring stuff so teams can focus on what matters.",
+  email: "nesh11hsen@gmail.com",
+  phone: "+60 12-976 3635",
+  whatsapp: "60129763635",
+  location: "Kuala Lumpur, Malaysia",
+  careerStart: "2017-02",
+  pills: ["🟢 Open to opportunities", "📍 Kuala Lumpur", "🌐 Remote-friendly", "🏆 Innovation Award 2024"],
+  summary: "Experienced IT professional with a strong background in Network Operations and Application Support, specializing in e-Commerce and secure mobile server platforms. Proven expertise in designing and implementing automation solutions using Microsoft Power Platform, including Power Automate workflows and Canvas Power Apps, to streamline business processes and improve operational efficiency. Skilled in integrating systems using REST APIs, connectors and JSON, enabling seamless data flow across Microsoft 365, cloud services and internal applications. Proficient in troubleshooting across servers, containers (Podman), databases (PostgreSQL) and AWS cloud environments, with hands-on experience in monitoring tools such as Nagios, Grafana and ELK. Adept at managing incidents via Jira, supporting deployments and ensuring high availability across production, UAT and DR environments.",
+  skills: {
+    "🤖 Automation": ["Power Automate (RPA & Logic)", "Power Apps (Canvas)", "Power Fx", "Excel Script (TypeScript)", "Google Apps Script", "Bash", "PowerShell", "Batch Script", "Python", "HTML + CSS"],
+    "📡 Monitoring": ["Nagios XI", "Grafana", "OpenSearch", "ELK Stack / Filebeat"],
+    "☁️ Cloud & DevOps": ["AWS EC2 / S3 / CloudWatch", "Ansible", "Podman", "Git"],
+    "🖥️ Servers & OS": ["Linux (RHEL)", "Windows Server", "Apache Tomcat", "Nginx", "PostgreSQL", "Firewalls & VPN"],
+    "💼 Microsoft 365": ["Excel (Advanced & Macros)", "Power BI", "SharePoint", "Teams workflows"],
+    "🤝 Collaboration": ["Jira", "Confluence", "Microsoft Teams"]
+  },
+  ratings: [["🤖 Automation Development", 95], ["🔍 Troubleshooting", 85], ["🗣️ Stakeholder Communication", 90], ["☁️ Cloud & Containers", 70]],
+  jobs: [
+    { em:"⚙️", title:"Application Support Engineer (IMS)", company:"Infinitium Technology Services, Malaysia", when:"Dec 2024 – Present", bullets:[
+      "Provide 1st and 2nd level technical support for e-Commerce and mobile server applications across development, staging, UAT, DR and production environments.",
+      "Diagnose and troubleshoot issues across multiple layers: web/app servers (Apache Tomcat, Nginx), containers (Podman), OS (RHEL, Windows Server), databases (PostgreSQL), network & security (firewalls, VPNs), cloud (AWS EC2, S3, CloudWatch) and automation (Ansible).",
+      "Monitor system health, performance and availability using Nagios, Grafana and Filebeat/ELK.",
+      "Design and maintain Power Automate workflows to streamline operations, reduce manual work and improve system reliability.",
+      "Support and enhance Power Platform integrations with internal systems and external services via APIs and connectors.",
+      "Resolve incident and service request tickets in Jira, following SLA timelines and escalation procedures.",
+      "Take part in deployments, rollbacks, certificate renewals and patching/hotfix activities with minimal downtime.",
+      "Assist customers and internal users during UAT and post-deployment validation; collaborate with Project Managers, QA and developers.",
+      "Maintain application-level monitoring to ensure data integrity and operational continuity."
+    ]},
+    { em:"📡", title:"Network Operations Center (NOC) Engineer", company:"Infinitium Technology Services, Malaysia", when:"Feb 2022 – Nov 2024", bullets:[
+      "Monitored network, infrastructure, database and application performance to ensure high availability.",
+      "Performed 1st level troubleshooting to mitigate issues; administered Nagios XI (add/remove/configure alerts).",
+      "Developed and managed Power Automate flows (cloud & desktop) to automate repetitive operational tasks and incident handling.",
+      "Built integrations between Microsoft 365 (Excel, SharePoint, Teams) and internal systems to improve workflow efficiency.",
+      "Designed automated notification systems and reporting tools using Power Platform and scripting; extended automation with JSON, APIs and connectors.",
+      "Reduced manual workload with RPA and workflow automation, improving SLA response times.",
+      "Resolved incident and service request tickets in Jira following SLA timelines and escalation procedures.",
+      "Worked closely with the Integrated Mobile Secure team to develop PowerShell/Bash scripts."
+    ]},
+    { em:"🛰️", title:"Telecommunication Site Engineer", company:"Bestium Technologies Sdn Bhd, Malaysia", when:"Jan 2018 – Jan 2022", bullets:[
+      "Site technician for Google servers and network equipment (switches, routers).",
+      "Ticket-based on-call support with 24/7 standby maintenance, including outstation support when needed."
+    ]},
+    { em:"🔧", title:"Field Engineer", company:"E-com Solution Sdn Bhd, Malaysia", when:"Feb 2017 – Dec 2017", bullets:[
+      "Troubleshot equipment faults escalated by Ericsson Malaysia Sdn Bhd.",
+      "Prepared quarterly preventive maintenance reports; 24/7 on-call and outstation standby support."
+    ]}
+  ],
+  projects: [
+    { em:"🏆", award:true, title:"Innovation Award 2024", short:"Recognised by Infinitium for delivering impactful automation solutions.", tags:["Award"], bullets:[] },
+    { em:"🔁", title:"SFTP Migration: Windows → Linux", role:"IMS2 Application Support", short:"Led the Q1 migration of SFTP operations to Linux-based environments.", tags:["Linux","Bash","PowerShell","Nagios"], bullets:[
+      "Successfully completed the IMS2 project to migrate SFTP operations to Linux.",
+      "Automated daily enrolment file processing with Bash and PowerShell for better reliability.",
+      "Added Nagios alerts to detect file presence, backups and error logs."
+    ]},
+    { em:"🤖", title:"Teams Bot for Standby PIC Tracking", role:"NOC", short:"Real-time tracking of standby personnel across departments.", tags:["Power Automate","Excel Script","Teams"], bullets:[
+      "Built with Power Automate + Excel Script + Teams integration.",
+      "Automated real-time tracking of standby personnel across departments.",
+      "Improved visibility and response time with automated notifications."
+    ]},
+    { em:"📧", title:"Automated Incident Email Notification", role:"NOC", short:"Consistent, timely incident updates to clients — no manual emails.", tags:["Power Automate","Excel"], bullets:[
+      "Designed a Power Automate-based communication workflow.",
+      "Integrated Excel templates and mailing logic for automated client updates.",
+      "Reduced manual effort and ensured consistent, timely incident communication."
+    ]},
+    { em:"📱", title:"Power Apps Flow Monitoring App", role:"NOC", short:"Mobile app to watch automation flows, logs and metrics on the go.", tags:["Power Apps","SharePoint","Excel"], bullets:[
+      "Designed a Canvas Power App to monitor automation workflows and track output in real time.",
+      "Mobile-friendly access for ops teams to view flow statuses, logs and key metrics.",
+      "Integrated with Power Automate and Excel/SharePoint for live updates and faster incident response."
+    ]},
+    { em:"📊", title:"Automated Shift Handover Reporting", role:"NOC", short:"One data source → HTML/JSON emails, PDFs and Teams posts, triggered by keywords.", tags:["Excel Web","Power Automate","Teams","OneDrive"], bullets:[
+      "Revamped daily shift handover using Excel for Web (real-time collaboration) + Power Automate.",
+      "Auto-generated HTML/JSON email reports, PDF reports in OneDrive and Microsoft Teams posts.",
+      "Keyword-triggered automation in Teams to start report generation and distribution."
+    ]}
+  ],
+  certs: ["🎖️ CCNA Exploration: Network Fundamentals", "🥇 Certified Network Engineer for IPv6 (Gold)", "💻 Udemy: JavaScript Fundamentals", "⚡ Udemy: Build Solutions with Power Apps, Power Automate & SharePoint"],
+  education: [["🎓", "Bachelor of Data Communication and Networking", "Multimedia University (MMU Melaka) · Jun 2012 – Oct 2016"]],
+  availability: "Open to roles in Kuala Lumpur and remote opportunities. Comfortable with cross-timezone collaboration and occasional travel.",
+  quote: "“Keeps systems running, prevents outages, and automates the repetitive stuff.” ⚡"
+};
+</script>
+
+<!-- ============ PAGE LOGIC ============ -->
+<script>
+const $ = s => document.querySelector(s);
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const D = DATA;
+const years = (() => { const [y, m] = D.careerStart.split("-").map(Number); const n = new Date(); return Math.floor(((n.getFullYear() - y) * 12 + n.getMonth() + 1 - m) / 12); })();
+
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),1800); }
+function burst(x, y, emojis){ for(let i=0;i<14;i++){ const b=el("span","burst",emojis[i%emojis.length]); b.style.left=x+"px"; b.style.top=y+"px";
+  const a=Math.random()*Math.PI*2, r=60+Math.random()*90; b.style.setProperty("--x",Math.cos(a)*r+"px"); b.style.setProperty("--y",Math.sin(a)*r+"px");
+  document.body.appendChild(b); setTimeout(()=>b.remove(),1000);} }
+
+// hero
+$("#name").textContent = D.name;
+$("#tagline").textContent = D.tagline;
+$("#pills").innerHTML = D.pills.map((p,i)=>`<span class="pill${i===0?" open":""}">${esc(i===0?p.replace(/^🟢\s*/,""):p)}</span>`).join("");
+$("#mailBtn").href = "mailto:" + D.email;
+$("#fab").href = "https://wa.me/" + D.whatsapp;
+const contacts = [
+  ["✉️","Email",D.email,"copy"],["📞","Phone",D.phone,"tel:"+D.phone.replace(/[^+\d]/g,"")],
+  ["💬","WhatsApp","Chat with me","https://wa.me/"+D.whatsapp],["📍","Location",D.location,null]
+];
+$("#contactCard").innerHTML = contacts.map(([i,l,v,act])=>`<div class="row" data-act="${act||""}" data-v="${esc(v)}"><div class="ico">${i}</div><div><small>${l}</small><b>${esc(v)}</b></div></div>`).join("");
+$("#contactCard").addEventListener("click", e => {
+  const r = e.target.closest(".row"); if(!r) return; const act=r.dataset.act;
+  if(act==="copy"){ navigator.clipboard?.writeText(r.dataset.v).then(()=>toast("📋 Email copied!"),()=>toast(r.dataset.v)); }
+  else if(act){ window.open(act, act.startsWith("http")?"_blank":"_self"); }
+});
+
+// typing effect
+(function type(){ let ri=0, ci=0, del=false; const t=$("#typed");
+  (function tick(){ const w=D.roles[ri]; t.textContent=w.slice(0,ci);
+    if(!del && ci<w.length){ci++; setTimeout(tick,70);} else if(!del){del=true; setTimeout(tick,1600);}
+    else if(ci>0){ci--; setTimeout(tick,35);} else {del=false; ri=(ri+1)%D.roles.length; setTimeout(tick,300);} })(); })();
+
+// stats
+const nSkills = Object.values(D.skills).flat().length;
+const stats = [["📅",years,"+","Years in IT & Telecom"],["🚀",D.projects.length-1,"","Automation Projects"],["🧰",nSkills,"+","Tools & Skills"],["🏆",1,"","Innovation Award"]];
+$("#stats").innerHTML = stats.map(([e,n,s,l])=>`<div class="card stat"><div class="em">${e}</div><div class="num" data-n="${n}" data-s="${s}">0</div><div class="lbl">${l}</div></div>`).join("");
+$("#about").innerHTML = `<p style="margin:0">${esc(D.summary)}</p>`;
+
+// skills
+const cats = ["✨ All", ...Object.keys(D.skills)];
+$("#chips").innerHTML = cats.map((c,i)=>`<button class="chip${i?"":" active"}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+$("#skillgrid").innerHTML = Object.entries(D.skills).flatMap(([c,list])=>list.map(s=>`<div class="skill" data-c="${esc(c)}">${esc(s)}<span class="cat">${esc(c)}</span></div>`)).join("");
+$("#chips").addEventListener("click", e => {
+  const b=e.target.closest(".chip"); if(!b) return;
+  document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));
+  const c=b.dataset.c; document.querySelectorAll(".skill").forEach(s=>s.classList.toggle("hide", c!=="✨ All" && s.dataset.c!==c));
+});
+$("#bars").innerHTML = D.ratings.map(([l,v])=>`<div class="bar"><div class="top"><span>${esc(l)}</span><span>${v}%</span></div><div class="track"><i data-w="${v}"></i></div></div>`).join("");
+
+// timeline
+$("#timeline").innerHTML = D.jobs.map((j,i)=>`<div class="card job${i===0?" open":""}" data-em="${j.em}">
+  <div class="head"><div><h3>${esc(j.title)}</h3><div class="co">🏢 ${esc(j.company)}</div></div><span class="when">${esc(j.when)}</span></div>
+  <div class="toggle">${i===0?"▲ Hide details":"▼ Show details"}</div>
+  <ul>${j.bullets.map(b=>`<li>${esc(b)}</li>`).join("")}</ul></div>`).join("");
+$("#timeline").addEventListener("click", e => { const j=e.target.closest(".job"); if(!j) return;
+  j.classList.toggle("open"); j.querySelector(".toggle").textContent = j.classList.contains("open")?"▲ Hide details":"▼ Show details"; });
+
+// projects
+$("#projgrid").innerHTML = D.projects.map(p=>`<div class="card proj${p.award?" award":""}">
+  <div class="em">${p.em}</div><h3>${esc(p.title)}</h3><p>${esc(p.short)}</p>
+  <div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+  ${p.bullets.length?`<ul>${p.bullets.map(b=>`<li>${esc(b)}</li>`).join("")}</ul><div class="more">👆 Tap for details</div>`:`<div class="more">🎉 Tap to celebrate</div>`}</div>`).join("");
+$("#projgrid").addEventListener("click", e => { const p=e.target.closest(".proj"); if(!p) return;
+  if(p.classList.contains("award")){ burst(e.clientX,e.clientY,["🎉","🏆","✨","🥳"]); return; }
+  p.classList.toggle("open"); p.querySelector(".more").textContent = p.classList.contains("open")?"👆 Tap to close":"👆 Tap for details"; });
+
+// certs, edu
+$("#certs").innerHTML = D.certs.map(c=>`<li>${esc(c)}</li>`).join("");
+$("#edu").innerHTML = D.education.map(([e,t,s])=>`<li><span>${e}</span><div><b>${esc(t)}</b><br><small style="color:var(--muted)">${esc(s)}</small></div></li>`).join("");
+$("#avail").textContent = D.availability;
+$("#quote").textContent = D.quote;
+$("#ctaBtns").innerHTML = `<a class="btn primary" href="mailto:${esc(D.email)}?subject=Job%20opportunity">✉️ Email me</a>
+  <a class="btn ghost" href="https://wa.me/${D.whatsapp}" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <button class="btn ghost" onclick="document.getElementById('pdfBtn').click()">📥 Get PDF</button>`;
+
+// reveal + counters + bars
+const io = new IntersectionObserver(es => es.forEach(en => { if(!en.isIntersecting) return; const t=en.target; t.classList.add("in");
+  t.querySelectorAll(".num").forEach(n=>{ const target=+n.dataset.n, s=n.dataset.s; let k=0; const step=()=>{ k++; n.textContent=Math.round(target*k/30)+(k>=30?s:""); if(k<30) requestAnimationFrame(step); }; step(); });
+  t.querySelectorAll(".track i").forEach(i=>i.style.width=i.dataset.w+"%"); io.unobserve(t); }), {threshold:.15});
+document.querySelectorAll(".reveal").forEach(s=>io.observe(s));
+
+// scroll progress
+addEventListener("scroll", () => { const h=document.documentElement; $("#progress").style.width = (h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"; }, {passive:true});
+
+// theme
+function setTheme(light){ document.body.classList.toggle("light",light); $("#theme").textContent = light?"🌙":"☀️"; try{localStorage.setItem("theme",light?"light":"dark");}catch(e){} }
+let saved=null; try{saved=localStorage.getItem("theme");}catch(e){}
+setTheme(saved==="light");
+$("#theme").onclick = () => setTheme(!document.body.classList.contains("light"));
+</script>
+
+<!-- ============ PDF (real text PDF, recruiter / ATS friendly) ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+// strip emoji — the PDF font can't draw them
+const plain = s => String(s).replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}\u{2190}-\u{21FF}]/gu, m => m==="→"?"to":"").replace(/\s{2,}/g," ").trim();
+
+function buildPDF(){
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({ unit:"pt", format:"a4" });
+  const W = doc.internal.pageSize.getWidth(), H = doc.internal.pageSize.getHeight();
+  const M = 46, CW = W - M*2, BODY = 11, LH = 15;
+  const ACC = [255,92,60], DARK = [30,30,50], GREY = [95,95,115];
+  let y = M;
+  const need = h => { if (y + h > H - M) { doc.addPage(); y = M; } };
+  const text = (s, size, style, color, x=M, width=CW, lh=LH) => {
+    doc.setFont("helvetica", style); doc.setFontSize(size); doc.setTextColor(...color);
+    const lines = doc.splitTextToSize(plain(s), width);
+    lines.forEach(l => { need(lh); doc.text(l, x, y); y += lh; });
+  };
+  const bullet = s => { doc.setFont("helvetica","normal"); doc.setFontSize(BODY);
+    const lines = doc.splitTextToSize(plain(s), CW-14); need(LH);
+    doc.setTextColor(...ACC); doc.text("•", M+2, y); doc.setTextColor(...DARK);
+    lines.forEach((l,i)=>{ if(i) need(LH); doc.text(l, M+14, y); y += LH; }); y += 1.5; };
+  const heading = s => { y += 10; need(40); doc.setFont("helvetica","bold"); doc.setFontSize(12.5); doc.setTextColor(...ACC);
+    doc.text(s.toUpperCase(), M, y); y += 5; doc.setDrawColor(...ACC); doc.setLineWidth(1.2); doc.line(M, y, M+CW, y); y += 15; };
+
+  // header band
+  doc.setFillColor(...ACC); doc.rect(0, 0, W, 6, "F");
+  y = M + 6;
+  doc.setFont("helvetica","bold"); doc.setFontSize(24); doc.setTextColor(...DARK); doc.text(D.name, M, y); y += 20;
+  text(D.pdfTitle, 12, "bold", ACC); y += 1;
+  text(`${D.email}  |  ${D.phone}  |  ${D.location}`, 10, "normal", GREY);
+  text(`Online profile: featte.github.io/resume`, 10, "normal", GREY);
+
+  heading("Professional Summary");
+  text(D.summary, BODY, "normal", DARK, M, CW, LH);
+
+  heading("Work Experience");
+  D.jobs.forEach((j, i) => {
+    if (i) y += 8;
+    need(LH*3);
+    doc.setFont("helvetica","bold"); doc.setFontSize(11.5); doc.setTextColor(...DARK); doc.text(plain(j.title), M, y);
+    doc.setFont("helvetica","normal"); doc.setFontSize(10); doc.setTextColor(...GREY);
+    doc.text(j.when, M+CW, y, { align:"right" }); y += LH;
+    text(j.company, 10.5, "italic", GREY); y += 3;
+    j.bullets.forEach(bullet);
+  });
+
+  heading("Key Projects & Achievements");
+  D.projects.forEach((p, i) => {
+    if (i) y += 5;
+    need(LH*2);
+    doc.setFont("helvetica","bold"); doc.setFontSize(11); doc.setTextColor(...DARK);
+    doc.text(plain(p.title), M, y);
+    if (p.role) { doc.setFont("helvetica","normal"); doc.setFontSize(9.5); doc.setTextColor(...GREY); doc.text(plain(p.role), M+CW, y, { align:"right" }); }
+    y += LH;
+    if (!p.bullets.length) text(p.short, BODY, "normal", DARK);
+    p.bullets.forEach(bullet);
+  });
+
+  heading("Technical Skills");
+  Object.entries(D.skills).forEach(([c, list]) => {
+    const label = plain(c) + ":  ";
+    doc.setFont("helvetica","bold"); doc.setFontSize(BODY);
+    const lw = doc.getTextWidth(label);
+    doc.setFont("helvetica","normal");
+    const lines = doc.splitTextToSize(list.join(", "), CW - lw);
+    need(LH * lines.length);
+    doc.setFont("helvetica","bold"); doc.setTextColor(...DARK); doc.text(label, M, y);
+    doc.setFont("helvetica","normal");
+    lines.forEach((l, k) => { doc.text(l, M + lw, y); y += LH; });
+    y += 2;
+  });
+
+  heading("Certifications & Award");
+  D.certs.forEach(bullet);
+  bullet("Innovation Award 2024 by Infinitium");
+
+  heading("Education");
+  D.education.forEach(([e, t, s]) => { text(t, 11, "bold", DARK); text(s, BODY, "normal", GREY); });
+
+  // footer page numbers
+  const n = doc.getNumberOfPages();
+  for (let i = 1; i <= n; i++) { doc.setPage(i); doc.setFont("helvetica","normal"); doc.setFontSize(8.5); doc.setTextColor(...GREY);
+    doc.text(`${D.name}  -  Page ${i} of ${n}`, W/2, H-22, { align:"center" }); }
+  return doc;
+}
+
+$("#pdfBtn").addEventListener("click", e => {
+  if (!window.jspdf) { toast("⏳ PDF tool still loading, try again"); return; }
+  burst(e.clientX || innerWidth/2, e.clientY || innerHeight/2, ["📄","✨","🚀"]);
+  buildPDF().save("Dinesh_Kanisen_Resume.pdf");
+  toast("📥 Downloading your PDF...");
+});
+</script>
+</body>
 </html>
